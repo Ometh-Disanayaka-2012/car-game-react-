@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background: #222;
+  overflow: hidden;
+  font-family: Arial;
+}
+
+.game {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.road {
+  width: 300px;
+  height: 600px;
+  background: #555;
+  border: 5px solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+.car {
+  position: absolute;
+  font-size: 50px;
+}
+
+.player {
+  bottom: 20px;
+}
+
+.enemy {
+  top: 0;
+}
+
+.score {
+  color: white;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.gameOver {
+  position: absolute;
+  width: 100%;
+  top: 220px;
+  text-align: center;
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 20px;
+}
